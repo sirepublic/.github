@@ -1,4 +1,4 @@
-<p align="left"><img src="assets/sirepublic-icon-512.png" width="112" alt="SI Republic icon"></p>
+<p align="left"><img src="../assets/sirepublic-icon-512.png" width="112" alt="SI Republic icon"></p>
 
 # SI Republic
 
